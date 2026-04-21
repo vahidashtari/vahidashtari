@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Vahid 👋
 
-<!--
-**vahidashtari/vahidashtari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer with a strong interest in DevOps, automation, and modern web applications.
 
-Here are some ideas to get you started:
+## About Me
+- Building web apps and internal tools
+- Working with JavaScript, TypeScript, and React
+- Interested in Docker, CI/CD, and scalable systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- JavaScript / TypeScript
+- React
+- Node.js
+- Docker
+- GitHub Actions
+- PostgreSQL
+
+## Currently
+- Improving deployment workflows
+- Exploring better DevOps practices
+- Building clean and maintainable systems
